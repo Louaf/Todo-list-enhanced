@@ -1,0 +1,47 @@
+#### GET / 
+
+GET http://localhost:5003
+
+#### Register a user Post /auth/register
+POST http://localhost:5003/auth/register
+Content-Type: application/json
+
+{
+    "username":"gelgamish@gmail.com",
+    "password":"msa masa mosa "
+}
+
+#### login a user Post /auth/login 
+POST http://localhost:5003/auth/login
+Content-Type: application/json
+
+{
+    "username":"gelgamish@gmail.com",
+    "password":"msa masa mosa "
+}
+
+### fetch all todos GET /Todos (protected)
+GET http://localhost:5003/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY3MTY0MTgwLCJleHAiOjE3NjcyNTA1ODB9.QQtjNUIBhsmEipTKlGS7JdAmPsO_YT4TXrwH2zp2xV8
+
+### creates a new todo Post (protected)
+POST  http://localhost:5003/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY3MTY0MTgwLCJleHAiOjE3NjcyNTA1ODB9.QQtjNUIBhsmEipTKlGS7JdAmPsO_YT4TXrwH2zp2xV8
+
+{
+    "task":"finish coding the projects "
+}
+
+### Update a todo  PUT / todo /:ID (protected)
+PUT http://localhost:5003/todos/2
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY2MzUxNDk3LCJleHAiOjE3NjY0Mzc4OTd9.iVdtXFyOO4fAsLfd2seSUzw6JJBA_AChFkUs7BbsZDU
+Content-Type: application/json
+
+{
+    "completed":1
+}
+
+### Delete a todo  DELETE / todo /:ID (protected)
+DELETE  http://localhost:5003/todos/2
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY2MzUxNDk3LCJleHAiOjE3NjY0Mzc4OTd9.iVdtXFyOO4fAsLfd2seSUzw6JJBA_AChFkUs7BbsZDU
+
